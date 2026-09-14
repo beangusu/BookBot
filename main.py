@@ -6,7 +6,7 @@ from stats import (
 )
 
 def get_booktext(filepath):
-    with open(filepath) as f:
+    with open(filepath, encoding="utf-8") as f:
         return f.read()
     
 def main():
